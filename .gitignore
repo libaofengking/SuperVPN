@@ -68,3 +68,6 @@ V2rayNG/app/google-services.json
 Thumbs.db
 .DS_Store
 HANDOFF.md
+
+# 允许 wrapper jar 入库（否则 clone 后无法构建）
+!V2rayNG/gradle/wrapper/gradle-wrapper.jar
